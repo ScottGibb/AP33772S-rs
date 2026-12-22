@@ -1,0 +1,8 @@
+[workspace]
+# The sync and async HAL implementations are mutually exclusive.
+# Leave interrupts out until it builds with both HALs (also broken in 0.1.9).
+semver_check_features = [
+    ["default"],
+    ["sync", "advanced", "defmt"],
+    ["async", "advanced", "defmt"],
+]
